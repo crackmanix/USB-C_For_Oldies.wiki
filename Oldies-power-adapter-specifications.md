@@ -12,3 +12,8 @@ Power Adapter Specs for PAL consoles
 |Megadrive 1|10|1.2|12|5.5mm x 2.1mm||
 |Super Nintendo|9|1.3|11.7|5.5mm x 2.5mm||
 |NES|9|1.3|11.7|5.5mm x 2.5mm||
+
+Power Adapter Specs for Portable PAL consoles
+|Console|Voltage (V)|Current (A)|Power (W)|Socket Type|Comments|
+|---|---|---|---|---|---|
+|PSP|5|2|10|4.0mm x 1.7mm||
